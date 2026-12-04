@@ -2,6 +2,11 @@
   "appId": "com.mallawi.guide",
   "appName": "دليل خدمات ملوي",
   "webDir": "www",
-  "server": { "androidScheme": "https" },
+  "server": {
+    "url": "https://fawry2027.github.io/mallawe/",
+    "androidScheme": "https",
+    "errorPath": "index.html",
+    "allowNavigation": ["fawry2027.github.io", "api.aladhan.com", "api.alquran.cloud", "*.mp3quran.net", "*.qurango.net", "stream.radiojar.com"]
+  },
   "plugins": { "LocalNotifications": { "iconColor": "#0b2a6f" } }
 }
